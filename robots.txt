@@ -1,2 +1,6 @@
 User-agent: *
+Disallow: /api/
+Disallow: /uploads/
+Disallow: /auth/
+Disallow: /tasks/
 Allow: /
